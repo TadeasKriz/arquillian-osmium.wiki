@@ -6,8 +6,8 @@ Welcome to the arquillian-osmium wiki!
 
 Properties:
 
-**osmium.developerName**:  
+`osmium.developerName`:  
 Developer name for certificate location.
 
-**osmium.provisioningProfile**:  
+`osmium.provisioningProfile`:  
 Path to a provisioning profile for this deployment.
